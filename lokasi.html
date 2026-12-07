@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokasi & Maps | Kopi Gang 05 Surabaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Kopi Gang 05</a>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="lokasi.html" class="active">Lokasi & Maps</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Lokasi & Peta Kedai</h2>
+        <p class="section-subtitle">Temukan kami di kawasan Gunung Anyar, Surabaya Timur. Akses mudah untuk kendaraan roda dua maupun roda empat.</p>
+
+        <!-- Peta Interaktif Google Maps -->
+        <div class="map-container">
+            <iframe
+                src="https://maps.google.com/maps?q=Jalan+Gunung+Anyar+Gang+5,+Surabaya&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Peta Lokasi Jl. Gunung Anyar Gang 05 Surabaya">
+            </iframe>
+        </div>
+
+        <div class="grid-2">
+            <div class="info-box">
+                <h3>Alamat Lengkap</h3>
+                <p style="margin-top: 0.5rem;">
+                    <strong>Kopi Gang 05</strong><br>
+                    Jl. Gunung Anyar Gang 05, Kel. Gunung Anyar,<br>
+                    Kec. Gunung Anyar, Kota Surabaya, Jawa Timur 60294
+                </p>
+                <br>
+                <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Gunung+Anyar+Gang+05,+Surabaya" target="_blank" class="btn">Buka di Google Maps</a>
+            </div>
+
+            <div class="info-box">
+                <h3>Jam Operasional</h3>
+                <p style="margin-top: 0.5rem;">
+                    <strong>Senin – Jumat:</strong> 09.00 – 22.00 WIB<br>
+                    <strong>Sabtu – Minggu:</strong> 08.00 – 23.00 WIB
+                </p>
+                <p style="margin-top: 0.8rem; color: #666;">
+                    *Patokan lokasi: Sekitar 5 menit dari kawasan kampus UPN Veteran Jawa Timur dan akses Jalan MERR.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kopi Gang 05 — Jl. Gunung Anyar Gang 05, Surabaya</p>
+        <p class="footer-note">Dibuat untuk tugas mata kuliah Literasi Digital</p>
+        <p><small>Sumber gambar: Unsplash.com | Peta: Google Maps</small></p>
+    </footer>
+
+</body>
+</html>

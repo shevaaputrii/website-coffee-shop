@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Kopi Gang 05 Surabaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Kopi Gang 05</a>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="lokasi.html">Lokasi & Maps</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Daftar Menu Kopi Gang 05</h2>
+        <p class="section-subtitle">Pilihan kopi racikan barista, minuman non-kopi menyegarkan, serta camilan pendamping.</p>
+
+        <!-- Kategori Kopi -->
+        <h3 class="menu-category">Signature & Classic Coffee</h3>
+        <div class="grid-3">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="Kopi Susu Gang 05">
+                <div class="card-body">
+                    <h3>Kopi Susu Gang 05</h3>
+                    <span class="price">Rp 18.000</span>
+                    <p>Espresso house blend dengan susu segar dan gula aren organik pilihan.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Americano">
+                <div class="card-body">
+                    <h3>Americano (Hot / Ice)</h3>
+                    <span class="price">Rp 15.000</span>
+                    <p>Double shot espresso dengan air mineral, rasa ringan dan menyegarkan.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80" alt="Cappuccino">
+                <div class="card-body">
+                    <h3>Cappuccino</h3>
+                    <span class="price">Rp 20.000</span>
+                    <p>Keseimbangan espresso, steamed milk, dan busa susu lembut di atasnya.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kategori Non-Kopi -->
+        <h3 class="menu-category">Non-Coffee</h3>
+        <div class="grid-3">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80" alt="Matcha Latte">
+                <div class="card-body">
+                    <h3>Matcha Latte</h3>
+                    <span class="price">Rp 22.000</span>
+                    <p>Bubuk matcha asli Jepang dipadukan dengan susu segar yang lembut.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=800&q=80" alt="Signature Chocolate">
+                <div class="card-body">
+                    <h3>Signature Chocolate</h3>
+                    <span class="price">Rp 20.000</span>
+                    <p>Cokelat dark pekat dengan tekstur creamy, cocok diminum hangat atau dingin.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80" alt="Lychee Tea">
+                <div class="card-body">
+                    <h3>Ice Lychee Tea</h3>
+                    <span class="price">Rp 16.000</span>
+                    <p>Teh seduh segar dengan sirup dan buah leci asli untuk cuaca panas Surabaya.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kategori Camilan -->
+        <h3 class="menu-category">Pastry & Camilan</h3>
+        <div class="grid-3">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Butter Croissant">
+                <div class="card-body">
+                    <h3>Butter Croissant</h3>
+                    <span class="price">Rp 20.000</span>
+                    <p>Croissant berlapis renyah dengan aroma mentega asli.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=800&q=80" alt="French Fries">
+                <div class="card-body">
+                    <h3>Kentang Goreng Gurih</h3>
+                    <span class="price">Rp 16.000</span>
+                    <p>Kentang goreng renyah disajikan hangat bersama saus sambal dan mayones.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80" alt="Toast Cokelat Keju">
+                <div class="card-body">
+                    <h3>Roti Bakar Cokelat Keju</h3>
+                    <span class="price">Rp 18.000</span>
+                    <p>Roti panggang lembut dengan isian meses cokelat melimpah dan parutan keju.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kopi Gang 05 — Jl. Gunung Anyar Gang 05, Surabaya</p>
+        <p class="footer-note">Dibuat untuk tugas mata kuliah Literasi Digital</p>
+        <p><small>Sumber gambar: Unsplash.com</small></p>
+    </footer>
+
+</body>
+</html>

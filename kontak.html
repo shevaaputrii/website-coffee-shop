@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak | Kopi Gang 05 Surabaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Kopi Gang 05</a>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="lokasi.html">Lokasi & Maps</a></li>
+                <li><a href="kontak.html" class="active">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <p class="section-subtitle">Ingin reservasi meja untuk kerja kelompok, pesan kopi dalam jumlah banyak, atau memberikan saran? Kirim pesan melalui formulir di bawah ini.</p>
+
+        <div class="grid-2">
+            <div class="contact-form">
+                <form onsubmit="event.preventDefault(); alert('Terima kasih! Pesan Anda telah terkirim ke Kopi Gang 05.'); this.reset();">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email atau No. WhatsApp</label>
+                        <input type="text" id="email" name="email" placeholder="Contoh: nama@email.com / 0812xxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pesan">Pesan / Keperluan Reservasi</label>
+                        <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                </form>
+            </div>
+
+            <div>
+                <div class="info-box" style="margin-bottom: 1.5rem;">
+                    <h3>Informasi Kontak</h3>
+                    <p style="margin-top: 0.6rem;"><strong>WhatsApp:</strong> +62 812-3456-7890</p>
+                    <p><strong>Email:</strong> halo@kopigang05.id</p>
+                    <p><strong>Instagram:</strong> @kopigang05.sby</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Reservasi Ruang Diskusi</h3>
+                    <p style="margin-top: 0.6rem;">
+                        Tersedia meja panjang berkapasitas hingga 10 orang untuk rapat organisasi atau kerja kelompok mahasiswa tanpa biaya sewa ruangan (cukup pemesanan minimal menu).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kopi Gang 05 — Jl. Gunung Anyar Gang 05, Surabaya</p>
+        <p class="footer-note">Dibuat untuk tugas mata kuliah Literasi Digital</p>
+        <p><small>Sumber gambar: Unsplash.com</small></p>
+    </footer>
+
+</body>
+</html>
