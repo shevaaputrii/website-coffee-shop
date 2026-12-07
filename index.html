@@ -1,17 +1,335 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beranda | Kopi Gang 05 Surabaya</title>
+
+    <title>FOURTY | Coffee Shop Surabaya</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #fffaf4;
+            color: #39271d;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            padding: 18px 7%;
+            background: #3b261b;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            color: #e6bd91;
+            font-size: 26px;
+            font-weight: bold;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #e6bd91;
+        }
+
+        .menu-toggle {
+            display: none;
+            color: white;
+            background: transparent;
+            border: none;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 550px;
+            padding: 80px 8%;
+            display: flex;
+            align-items: center;
+            color: white;
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(35, 20, 12, 0.9),
+                    rgba(35, 20, 12, 0.35)
+                ),
+                url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1600&q=85")
+                center/cover;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero-label {
+            color: #e6bd91;
+            letter-spacing: 4px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 6vw, 65px);
+            line-height: 1.15;
+            margin: 18px 0;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            margin: 5px;
+            border-radius: 30px;
+            background: #bd8656;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #8d5c37;
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+        }
+
+        /* SAMBUTAN */
+        .welcome {
+            text-align: center;
+            padding: 75px 20px 35px;
+        }
+
+        .welcome h2 {
+            font-size: 32px;
+            color: #70452c;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+            color: #6e625a;
+        }
+
+        /* KEUNGGULAN */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 35px 8% 75px;
+        }
+
+        .feature {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            transform: translateY(-7px);
+        }
+
+        .feature .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            color: #70452c;
+        }
+
+        .feature p {
+            color: #6e625a;
+            line-height: 1.7;
+        }
+
+        /* MENU FAVORIT */
+        .menu-section {
+            padding: 65px 8%;
+            background: #f5ede3;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #70452c;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #76665b;
+            margin-bottom: 40px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 22px;
+        }
+
+        .card-body h3 {
+            color: #70452c;
+            margin-top: 0;
+        }
+
+        .price {
+            color: #b87945;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .card-body p {
+            color: #6e625a;
+            line-height: 1.7;
+        }
+
+        /* AJAKAN */
+        .home-cta {
+            text-align: center;
+            padding: 70px 20px;
+            background: #3b261b;
+            color: white;
+        }
+
+        .home-cta h2 {
+            font-size: 30px;
+        }
+
+        .home-cta p {
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 25px 15px;
+            text-align: center;
+            background: #251810;
+            color: white;
+            line-height: 1.7;
+        }
+
+        footer p {
+            margin: 7px;
+        }
+
+        .footer-note {
+            color: #d6b99e;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                padding: 15px 0;
+                gap: 18px;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .hero {
+                min-height: 500px;
+                padding: 60px 7%;
+            }
+
+            .features,
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+
+            .welcome h2,
+            .section-title {
+                font-size: 27px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
+    <!-- NAVBAR -->
     <header>
         <nav class="navbar">
-            <a href="index.html" class="logo">Kopi Gang 05</a>
-            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">&#9776;</button>
+
+            <a href="index.html" class="logo">☕ FOURTY</a>
+
+            <button class="menu-toggle"
+                onclick="document.querySelector('.nav-links').classList.toggle('show')">
+                &#9776;
+            </button>
+
             <ul class="nav-links">
                 <li><a href="index.html" class="active">Beranda</a></li>
                 <li><a href="profil.html">Profil</a></li>
@@ -19,56 +337,194 @@
                 <li><a href="lokasi.html">Lokasi & Maps</a></li>
                 <li><a href="kontak.html">Kontak</a></li>
             </ul>
+
         </nav>
     </header>
 
     <main>
+
+        <!-- HERO -->
         <section class="hero">
-            <h1>Seduhan Hangat di Tengah Gunung Anyar</h1>
-            <p>Nikmati racikan biji kopi pilihan Nusantara dengan suasana nyaman untuk nugas, bekerja, maupun bersantai di Jl. Gunung Anyar Gang 05, Surabaya.</p>
-            <a href="menu.html" class="btn">Lihat Daftar Menu</a>
-            <a href="lokasi.html" class="btn btn-outline">Kunjungi Lokasi</a>
+
+            <div class="hero-content">
+
+                <span class="hero-label">WELCOME TO FOURTY</span>
+
+                <h1>Secangkir Kopi, Sejuta Cerita.</h1>
+
+                <p>
+                    Temukan pengalaman menikmati kopi dengan cita rasa
+                    istimewa dan suasana yang nyaman. FOURTY hadir menjadi
+                    tempat terbaik untuk bersantai, bekerja, mengerjakan
+                    tugas, dan berbagi cerita bersama orang tersayang.
+                </p>
+
+                <a href="menu.html" class="btn">
+                    Lihat Menu
+                </a>
+
+                <a href="lokasi.html" class="btn btn-outline">
+                    Kunjungi Kami
+                </a>
+
+            </div>
+
         </section>
 
-        <section class="container">
-            <h2 class="section-title">Menu Favorit Pelanggan</h2>
-            <p class="section-subtitle">Beberapa racikan andalan yang paling sering dipesan di Kopi Gang 05.</p>
+        <!-- SAMBUTAN -->
+        <section class="welcome">
+
+            <h2>Selamat Datang di FOURTY</h2>
+
+            <p>
+                FOURTY bukan sekadar tempat menikmati kopi.
+                Kami menghadirkan ruang yang hangat dan nyaman
+                untuk setiap momen. Mulai dari menikmati waktu
+                sendiri, berkumpul bersama teman, hingga
+                menyelesaikan pekerjaan ditemani secangkir kopi.
+            </p>
+
+        </section>
+
+        <!-- KEUNGGULAN -->
+        <section class="features">
+
+            <div class="feature">
+                <div class="icon">☕</div>
+                <h3>Kopi Berkualitas</h3>
+                <p>
+                    Menghadirkan pilihan kopi dengan cita rasa
+                    nikmat dan aroma yang menggugah selera.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="icon">🏡</div>
+                <h3>Tempat Nyaman</h3>
+                <p>
+                    Suasana hangat dan santai untuk berkumpul,
+                    bekerja, belajar, maupun bersantai.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="icon">❤️</div>
+                <h3>Pelayanan Ramah</h3>
+                <p>
+                    Memberikan pelayanan terbaik agar setiap
+                    kunjungan menjadi pengalaman menyenangkan.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- MENU FAVORIT -->
+        <section class="menu-section">
+
+            <h2 class="section-title">
+                Menu Favorit FOURTY
+            </h2>
+
+            <p class="section-subtitle">
+                Temukan pilihan menu favorit untuk menemani harimu.
+            </p>
 
             <div class="grid-3">
+
                 <div class="card">
-                    <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="Es Kopi Susu Gula Aren">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80"
+                        alt="Kopi Susu FOURTY">
+
                     <div class="card-body">
-                        <h3>Kopi Susu Gang 05</h3>
+                        <h3>Kopi Susu FOURTY</h3>
+
                         <span class="price">Rp 18.000</span>
-                        <p>Perpaduan espresso house blend, susu segar, dan gula aren murni yang creamy dan seimbang.</p>
+
+                        <p>
+                            Perpaduan espresso, susu segar,
+                            dan gula aren yang creamy dan seimbang.
+                        </p>
                     </div>
+
                 </div>
 
                 <div class="card">
-                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Americano">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80"
+                        alt="Classic Americano">
+
                     <div class="card-body">
                         <h3>Classic Americano</h3>
+
                         <span class="price">Rp 15.000</span>
-                        <p>Ekstraksi kopi Arabika pilihan dengan karakter bersih dan aroma khas, tersedia panas atau dingin.</p>
+
+                        <p>
+                            Kopi dengan karakter rasa kuat,
+                            aroma khas, dan sensasi menyegarkan.
+                        </p>
                     </div>
+
                 </div>
 
                 <div class="card">
-                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Butter Croissant">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+                        alt="Butter Croissant">
+
                     <div class="card-body">
                         <h3>Butter Croissant</h3>
+
                         <span class="price">Rp 20.000</span>
-                        <p>Pastry renyah di luar dan lembut di dalam, dipanggang hangat setiap pagi sebagai teman ngopi.</p>
+
+                        <p>
+                            Pastry renyah di luar dan lembut
+                            di dalam, cocok sebagai teman ngopi.
+                        </p>
                     </div>
+
                 </div>
+
             </div>
+
         </section>
+
+        <!-- AJAKAN BERKUNJUNG -->
+        <section class="home-cta">
+
+            <h2>Make Your Day Better with FOURTY!</h2>
+
+            <p>
+                Saatnya menikmati kopi favorit dan menciptakan
+                cerita baru bersama FOURTY.
+            </p>
+
+            <a href="lokasi.html" class="btn">
+                Temukan Lokasi Kami
+            </a>
+
+        </section>
+
     </main>
 
+    <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 Kopi Gang 05 — Jl. Gunung Anyar Gang 05, Surabaya</p>
-        <p class="footer-note">Dibuat untuk tugas mata kuliah Literasi Digital</p>
-        <p><small>Sumber gambar: Unsplash.com</small></p>
+
+        <p>
+            &copy; 2026 FOURTY Coffee Shop — Surabaya
+        </p>
+
+        <p class="footer-note">
+            Dibuat untuk tugas mata kuliah Literasi Digital
+        </p>
+
+        <p>
+            <small>Sumber gambar: Unsplash.com</small>
+        </p>
+
     </footer>
 
 </body>
